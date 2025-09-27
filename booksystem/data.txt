@@ -1,0 +1,450 @@
+The Count of Monte Cristo
+Alexandre Dumas
+Penguin Classics
+2002-01-10
+Stephen Semel
+none
+S
+Romance
+Redemption
+4.6
+894
+185326733
+true
+8
+9.95
+Dracula
+Bram Stoker
+Archibald Constable and Company
+1910-07-27
+Anne Goursaud
+Bram Stoker Award
+H
+Horror
+Death
+4.0
+418
+140047002
+false
+6
+9.95
+The Stranger
+Albert Camus
+Hamish Hamilto
+1923-08-24
+Leilani Polk
+None
+S
+Action
+Prejudice
+4.4
+159
+978067972
+true
+3
+24.99
+Slaughterhouse-Five
+Kurt Vonnegut
+Delacorte
+1920-08-05
+Seymour Lawrence
+Nebula and Hugo Award
+S
+History
+Power
+4.4
+190
+978081298
+false
+6
+9.99
+Invisible Man
+Ralph Ellison
+Random House
+2004-08-19
+Frank Taylor
+National Book Award for Fiction
+S
+Fiction
+Redemption
+4.5
+581
+978067960
+true
+9
+7.95
+Beloved
+Toni Morrison
+Alfred A. Knopf Inc.
+2008-02-08
+Toni Morrison
+Pulitzer Prize for Fiction
+S
+Fiction
+Oppression
+3.9
+334
+140003341
+true
+5
+23.0
+Crime And Punishment
+Fyodor Dostoyevsky
+The Russian Messenger
+2021-07-22
+Jessie Coulson
+None
+H
+Fiction
+Power
+4.6
+448
+978055389
+false
+7
+24.0
+Animal Farm
+George Orwell
+Secker & Warburg
+1978-07-22
+Claire Boulter
+Prometheus Hall of Fame Award
+S
+Fiction
+Betrayal
+4.6
+86
+978935656
+true
+9
+10.99
+Pride and Prejudices
+Jane Austen
+T. Egerton, Whitehall
+1918-01-01
+William Gifford
+Peabody Award
+S
+Fiction
+Love
+4.5
+254
+148257615
+false
+12
+8.95
+One Hundred Years of Solitude
+Gabriel García Márquez
+Sudamericana Press
+1998-09-10
+Buendia
+Rómulo Gallegos Prize
+H
+Fiction
+Family
+4.6
+448
+978006112
+true
+10
+21.0
+The Prime of Miss Jean Brodie
+Muriel Spark
+Macmillan
+1915-05-10
+Jay Presson Allen
+British Literature Award
+H
+Fiction
+Love
+4.5
+170
+978057361
+true
+5
+17.95
+Things Fall Apart
+Chinua Achebe
+William Heinemann Ltd.
+2022-03-16
+M. Keith Booker
+Margaret Wong Memorial Prize
+H
+Fiction
+Sacrifice
+4.2
+209
+38547454
+false
+6
+17.95
+Brave New World
+Aldous Huxley
+Chatto & Windus
+1963-08-20
+Jonathan Greenberg
+Le Monde's Books of the Century
+S
+Fiction
+Oppression
+4.4
+311
+978006085
+false
+9
+16.95
+A Passage to India
+E. M. Forster
+E Arnold & Co.
+1966-09-09
+Kate Symondson 
+James Tait Black Memorial Prize
+H
+Adventure
+Oppression
+4.1
+368
+978015671
+true
+10
+8.99
+Mrs. Dalloway
+Virginia Woolf
+Hogarth Press
+2007-08-19
+Virginia Woolf
+Women's Prize for fiction
+S
+Romance
+Family
+4.1
+166
+978015662
+true
+7
+5.29
+Moby-Dick
+Herman Melville
+Harper and Brothers
+2001-11-19
+Hershel Parker
+None
+S
+Adventure
+Redemption
+3.8
+378
+978938002
+true
+4
+11.29
+Jane Eyre
+Charlotte Bronte
+Smith, Elder, and Co.
+1991-10-21
+Currer Bell
+National Book Award for Fiction
+S
+Fiction
+Sacrifice
+4.5
+448
+55321140
+true
+8
+10.18
+1984
+George Orwell
+Secker & Warburg
+2001-10-13
+Eric Arthur Blair
+Prometheus Hall of Fame Award
+S
+Fiction
+Power
+4.5
+328
+978141146
+true
+10
+11.99
+The Grapes Of Wrath
+John Steinbeck
+Viking Press-James Lloyd
+1922-07-19
+Pascal Covici
+Pulitzer Prize for Fiction
+S
+Fiction
+Oppression
+5.0
+619
+978023003
+true
+12
+20.35
+Lord of the Flies
+William Golding
+Faber and Faber
+1983-10-15
+Franklin Goth
+Nobel Prize in Literature
+S
+Thriller
+Power
+4.5
+224
+978110115
+true
+10
+12.28
+Ulysses
+James Joyce
+Shakespeare and Company
+2006-04-27
+James Joyce
+Art of Reportage
+S
+Fiction
+Family
+4.3
+732
+39474312
+true
+8
+26.79
+Alice’s Adventures In Wonderland
+Lewis Carroll
+Macmillan
+2009-12-27
+Selwyn H. Goodacre
+Carnegie Medal for Illustration
+H
+Adventure
+Friendship
+4.4
+104
+979836920
+true
+7
+7.35
+Midnight’s Children
+Salman Rushdi
+Jonathan Cape
+2004-04-07
+Salman Rushdi
+Booker Prize
+S
+Fiction
+Freedom
+4.2
+446
+978009957
+false
+3
+23.0
+The Catcher in the Rye
+J. D. Salinger
+Little, Brown
+2002-11-21
+J. D. Salinger
+None
+S
+YoungAdult
+Death
+4.4
+234
+978031676
+false
+9
+12.99
+Lolita
+Vladimir Nabokov
+Olympia Press
+2007-01-23
+Maurice Girodias
+National Book Awards Finalist
+H
+Fiction
+Love
+4.2
+336
+978067972
+true
+12
+18.45
+The Lord Of The Rings
+J. R. R. Tolkien
+Allen & Unwin
+2006-11-03
+Christopher Tolkien
+International Fantasy Award for Fiction
+H
+Adventure
+Friendship
+4.8
+1216
+978054400
+false
+6
+38.99
+To Kill A Mocking Bird
+Harper Lee
+CornerStone Digital
+2005-12-13
+Tay Hohoff
+Pulitzer Prize for Fiction
+H
+Thriller
+Redemption
+5.0
+322
+978044631
+true
+6
+24.0
+On the Road
+Jack Kerouac
+Viking Press
+2009-01-11
+Howard Cunnell
+Pulitzer Prize for Fiction
+H
+Fiction
+Sacrifice
+4.0
+320
+978014004
+true
+6
+11.89
+Catch-22
+Joseph Heller
+Simon & Schuster
+2014-03-16
+Robert Gottlieb
+None
+S
+Fiction
+Power
+4.5
+453
+67112805
+true
+9
+25.99
+The Great Gatsby
+F. Scott Fitzgerald
+Charles Scribner's Sons
+2008-07-15
+Maxwell Perkins
+None
+S
+Fiction
+Friendship
+3.6
+208
+978074327
+true
+11
+6.99
